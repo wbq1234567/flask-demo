@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}登录 · 云市 CloudMart{% endblock %}
+
+{% block content %}
+<div class="auth-wrap">
+  <form class="card form-card" method="post">
+    <h1>账号登录</h1>
+    <p class="muted">演示账号：demo / demo123　管理员：admin / admin123</p>
+    <label>用户名
+      <input type="text" name="username" required autofocus>
+    </label>
+    <label>密码
+      <input type="password" name="password" required>
+    </label>
+    <button class="btn btn-primary btn-block" type="submit">登录</button>
+    <p class="muted small">还没有账号？<a href="{{ url_for('auth.register') }}">立即注册</a></p>
+  </form>
+</div>
+{% endblock %}

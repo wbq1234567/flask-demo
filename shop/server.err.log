@@ -1,0 +1,119 @@
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.196.28.139:5000
+Press CTRL+C to quit
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 115-598-061
+127.0.0.1 - - [25/Dec/2026 10:06:35] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:41] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:41] "GET /static/img/coldbrew.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:41] "GET /static/img/packing.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:41] "GET /static/img/backpack.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:41] "GET /static/img/desk.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:41] "GET /static/img/mug.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:41] "GET /static/img/coffee.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:42] "GET /product/1 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:42] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:42] "GET /static/img/headphone.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:42] "GET /static/img/keyboard.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:42] "GET /static/img/powerbank.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:43] "GET /auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:43] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "GET /auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "POST /auth/login HTTP/1.1" 302 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "GET /static/img/packing.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "GET /static/img/coldbrew.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "GET /static/img/backpack.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "GET /static/img/desk.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "GET /static/img/mug.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:44] "GET /static/img/coffee.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /product/1 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/img/headphone.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/img/powerbank.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/img/keyboard.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "POST /cart/add/1 HTTP/1.1" 302 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /cart/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/img/headphone.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /product/4 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/img/coffee.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/img/coldbrew.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "POST /cart/add/4 HTTP/1.1" 302 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /cart/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/img/coffee.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:45] "GET /static/img/headphone.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:46] "GET /cart/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:46] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:46] "GET /static/img/coffee.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:46] "GET /static/img/headphone.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:47] "GET /orders/checkout HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:47] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:47] "GET /orders/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:47] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:47] "GET /orders/checkout HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:47] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:48] "POST /orders/checkout HTTP/1.1" 302 -
+127.0.0.1 - - [25/Dec/2026 10:06:48] "GET /orders/1 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:48] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:48] "GET /orders/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:48] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:49] "GET /orders/1 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:49] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:49] "POST /orders/1/pay HTTP/1.1" 302 -
+127.0.0.1 - - [25/Dec/2026 10:06:49] "GET /orders/1 HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:49] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "GET /auth/login HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "POST /auth/login HTTP/1.1" 302 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "GET /static/img/desk.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "GET /static/img/backpack.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "GET /static/img/packing.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "GET /static/img/coldbrew.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "GET /static/img/coffee.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:51] "GET /static/img/mug.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /admin/ HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /admin/products HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/img/packing.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/img/coldbrew.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/img/desk.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/img/backpack.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/img/mug.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/img/coffee.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/img/powerbank.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/img/keyboard.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:52] "GET /static/img/headphone.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:53] "GET /admin/orders HTTP/1.1" 200 -
+127.0.0.1 - - [25/Dec/2026 10:06:53] "GET /static/css/style.css HTTP/1.1" 304 -
+ * Detected change in 'C:\\Users\\王柄淇\\Doubao\\chats\\2026-12-25\\new-chat\\shop\\db.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 115-598-061
+ * Detected change in 'C:\\Users\\王柄淇\\Doubao\\chats\\2026-12-25\\new-chat\\shop\\blueprints\\cart.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 115-598-061
+ * Detected change in 'C:\\Users\\王柄淇\\Doubao\\chats\\2026-12-25\\new-chat\\shop\\tools\\build_report.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 115-598-061
+ * Detected change in 'C:\\Users\\王柄淇\\Doubao\\chats\\2026-12-25\\new-chat\\shop\\tools\\build_report.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 115-598-061
+ * Detected change in 'C:\\Users\\王柄淇\\Doubao\\chats\\2026-12-25\\new-chat\\shop\\tools\\build_report.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 115-598-061

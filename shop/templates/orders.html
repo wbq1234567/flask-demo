@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}我的订单 · 云市 CloudMart{% endblock %}
+
+{% block content %}
+<h1 class="page-title">我的订单</h1>
+
+{% if orders %}
+<div class="order-list">
+  {% for o in orders %}
+    <a class="order-card" href="{{ url_for('orders.detail', order_id=o.id) }}">
+      <div>
+        <p class="order-no">订单号 {{ o.order_no }}</p>
+        <p class="muted">{{ o.created_at }} · {{ o.item_count or 0 }} 件商品</p>
+      </div>
+      <div class="order-side">
+        <span class="status status-{{ o.status }}">{{ o.status | status_text }}</span>
+        <strong>{{ o.total_cents | money }}</strong>
+      </div>
+    </a>
+  {% endfor %}
+</div>
+{% else %}
+<div class="empty">
+  <p>你还没有下过订单</p>
+  <a class="btn btn-primary" href="{{ url_for('shop.index') }}">去购物</a>
+</div>
+{% endif %}
+{% endblock %}

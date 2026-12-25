@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}{{ '编辑商品' if product else '新增商品' }} · 云市 CloudMart{% endblock %}
+
+{% block content %}
+<div class="admin-head">
+  <h1 class="page-title">{{ '编辑商品' if product else '新增商品' }}</h1>
+  <nav class="admin-nav">
+    <a href="{{ url_for('admin.dashboard') }}">数据看板</a>
+    <a class="active" href="{{ url_for('admin.products') }}">商品管理</a>
+    <a href="{{ url_for('admin.orders') }}">订单管理</a>
+    <a href="{{ url_for('shop.index') }}">返回前台</a>
+  </nav>
+</div>
+
+<form class="card form-card wide" method="post" enctype="multipart/form-data">
+  <label>商品名称
+    <input type="text" name="name" required value="{{ product.name if product else '' }}">
+  </label>
+  <label>副标题
+    <input type="text" name="subtitle" value="{{ product.subtitle if product else '' }}">
+  </label>
+  <label>商品描述
+    <textarea name="description" rows="4">{{ product.description if product else '' }}</textarea>
+  </label>
+  <div class="form-row">
+    <label>价格（元）
+      <input type="number" step="0.01" min="0" name="price" required
+             value="{{ '%.2f' % (product.price_cents / 100) if product else '' }}">
+    </label>
+    <label>库存
+      <input type="number" min="0" name="stock" required value="{{ product.stock if product else 0 }}">
+    </label>
+    <label>分类
+      <select name="category_id" required>
+        {% for c in categories %}
+          <option value="{{ c.id }}" {{ 'selected' if product and product.category_id == c.id }}>{{ c.name }}</option>
+        {% endfor %}
+      </select>
+    </label>
+  </div>
+  <label>图片文件名（位于 static/img 下）
+    <input type="text" name="image" value="{{ product.image if product else 'default.jpg' }}">
+  </label>
+  <label>或上传新图片（jpg/png/webp，≤2MB）
+    <input type="file" name="image_file" accept="image/*">
+  </label>
+  <div class="actions">
+    <button class="btn btn-primary" type="submit">保存</button>
+    <a class="btn btn-ghost" href="{{ url_for('admin.products') }}">取消</a>
+  </div>
+</form>
+{% endblock %}
+

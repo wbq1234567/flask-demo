@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}确认订单 · 云市 CloudMart{% endblock %}
+
+{% block content %}
+<h1 class="page-title">确认订单</h1>
+
+<div class="checkout-layout">
+  <form class="card form-card" method="post">
+    <h3>收货信息</h3>
+    <label>收货人
+      <input type="text" name="receiver_name" value="{{ form.receiver_name if form else '' }}" required>
+    </label>
+    <label>联系电话
+      <input type="tel" name="receiver_phone" value="{{ form.receiver_phone if form else '' }}"
+             pattern="[0-9]{7,15}" required>
+    </label>
+    <label>详细地址
+      <textarea name="address" rows="3" required
+                placeholder="省份 城市 区县 街道门牌号">{{ form.address if form else '' }}</textarea>
+    </label>
+    <button class="btn btn-primary btn-block" type="submit">提交订单</button>
+    <p class="muted small">本项目为教学演示，提交后可在订单详情页使用“模拟支付”。</p>
+  </form>
+
+  <aside class="summary">
+    <h3>商品清单</h3>
+    {% for item in items %}
+      <div class="summary-item">
+        <span>{{ item.name }} × {{ item.quantity }}</span>
+        <span>{{ (item.price_cents * item.quantity) | money }}</span>
+      </div>
+    {% endfor %}
+    <div class="summary-row total"><span>应付总额</span><span>{{ total | money }}</span></div>
+  </aside>
+</div>
+{% endblock %}

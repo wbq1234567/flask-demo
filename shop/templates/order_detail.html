@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}订单详情 · 云市 CloudMart{% endblock %}
+
+{% block content %}
+<nav class="breadcrumb">
+  <a href="{{ url_for('orders.list_orders') }}">我的订单</a> / <span>{{ order.order_no }}</span>
+</nav>
+
+<div class="detail-head">
+  <div>
+    <h1 class="page-title">订单 {{ order.order_no }}</h1>
+    <p class="muted">下单时间 {{ order.created_at }}</p>
+  </div>
+  <span class="status status-{{ order.status }}">{{ order.status | status_text }}</span>
+</div>
+
+<div class="checkout-layout">
+  <div class="card">
+    <h3>商品明细</h3>
+    <table class="table">
+      <thead>
+        <tr><th>商品</th><th>单价</th><th>数量</th><th class="right">小计</th></tr>
+      </thead>
+      <tbody>
+        {% for i in items %}
+          <tr>
+            <td>{{ i.product_name }}</td>
+            <td>{{ i.unit_cents | money }}</td>
+            <td>{{ i.quantity }}</td>
+            <td class="right">{{ (i.unit_cents * i.quantity) | money }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+      <tfoot>
+        <tr><td colspan="3" class="right">订单总额</td><td class="right"><strong>{{ order.total_cents | money }}</strong></td></tr>
+      </tfoot>
+    </table>
+
+    <h3>收货信息</h3>
+    <p>{{ order.receiver_name }} · {{ order.receiver_phone }}</p>
+    <p class="muted">{{ order.address }}</p>
+
+    <div class="actions">
+      {% if order.status == 'pending' %}
+        <form action="{{ url_for('orders.pay', order_id=order.id) }}" method="post">
+          <button class="btn btn-primary">模拟支付</button>
+        </form>
+        <form action="{{ url_for('orders.cancel', order_id=order.id) }}" method="post"
+              onsubmit="return confirm('确定取消该订单吗？库存会一并恢复。')">
+          <button class="btn btn-outline">取消订单</button>
+        </form>
+      {% endif %}
+    </div>
+  </div>
+
+  <aside class="summary">
+    <h3>状态流转</h3>
+    <ol class="timeline">
+      <li class="{{ 'on' if order.status in ['pending','paid','shipped','done'] }}">提交订单</li>
+      <li class="{{ 'on' if order.status in ['paid','shipped','done'] }}">完成支付</li>
+      <li class="{{ 'on' if order.status in ['shipped','done'] }}">商家发货</li>
+      <li class="{{ 'on' if order.status == 'done' }}">交易完成</li>
+      {% if order.status == 'cancelled' %}<li class="on danger">订单已取消</li>{% endif %}
+    </ol>
+    <a class="btn btn-ghost btn-block" href="{{ url_for('orders.list_orders') }}">返回订单列表</a>
+  </aside>
+</div>
+{% endblock %}

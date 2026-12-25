@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}商品管理 · 云市 CloudMart{% endblock %}
+
+{% block content %}
+<div class="admin-head">
+  <h1 class="page-title">商品管理</h1>
+  <nav class="admin-nav">
+    <a href="{{ url_for('admin.dashboard') }}">数据看板</a>
+    <a class="active" href="{{ url_for('admin.products') }}">商品管理</a>
+    <a href="{{ url_for('admin.orders') }}">订单管理</a>
+    <a href="{{ url_for('shop.index') }}">返回前台</a>
+  </nav>
+</div>
+
+<div class="toolbar">
+  <a class="btn btn-primary" href="{{ url_for('admin.product_new') }}">+ 新增商品</a>
+  <span class="muted">共 {{ products | length }} 条记录</span>
+</div>
+
+<section class="card">
+  <table class="table">
+    <thead>
+      <tr><th>图片</th><th>名称</th><th>分类</th><th>价格</th><th>库存</th><th>状态</th><th class="right">操作</th></tr>
+    </thead>
+    <tbody>
+      {% for p in products %}
+        <tr>
+          <td><img class="table-thumb" src="{{ url_for('static', filename='img/' ~ p.image) }}" alt=""></td>
+          <td>
+            <strong>{{ p.name }}</strong>
+            <div class="muted small">{{ p.subtitle }}</div>
+          </td>
+          <td>{{ p.category_name }}</td>
+          <td>{{ p.price_cents | money }}</td>
+          <td>{{ p.stock }}</td>
+          <td>
+            {% if p.is_active %}<span class="status status-paid">在售</span>
+            {% else %}<span class="status status-cancelled">已下架</span>{% endif %}
+          </td>
+          <td class="right nowrap">
+            <a class="btn btn-sm btn-outline" href="{{ url_for('admin.product_edit', product_id=p.id) }}">编辑</a>
+            <form class="inline" action="{{ url_for('admin.product_toggle', product_id=p.id) }}" method="post">
+              <button class="btn btn-sm btn-ghost">{{ '下架' if p.is_active else '上架' }}</button>
+            </form>
+          </td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}
